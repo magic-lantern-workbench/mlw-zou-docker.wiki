@@ -66,6 +66,20 @@ $ docker compose -f docker-compose-studio.yml up -d --build
  ✔ Container zou              Created                                                                                          0.0s 
 `````
 
+## Verify Docker Containers
+
+You can verify that the containers are running with:
+
+`````
+$ docker container ls
+CONTAINER ID   IMAGE                       COMMAND                  CREATED         STATUS                            PORTS      NAMES
+a628814a7abe   linux-zou                   "/docker-entrypoint.…"   4 minutes ago   Restarting (255) 40 seconds ago              zou
+7d904232396f   postgres:16                 "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes (healthy)            5432/tcp   zou-postgres
+4857bd4a791b   redis:7-alpine              "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes                      6379/tcp   zou-redis
+2fc971d4f672   getmeili/meilisearch:v1.8   "tini -- /bin/sh -c …"   4 minutes ago   Up 4 minutes                      7700/tcp   zou-meilisearch
+
+`````
+
 ## Initialize the Database Schema
 
 >[!Note]
