@@ -66,3 +66,5 @@ To stop the Docker containers, use
 `````
 docker compose down
 `````
+
+Use the '-v' option to also remove the volumes. Note that removing volumes is not recoverable, so use at your own risk.
