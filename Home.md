@@ -4,6 +4,10 @@ This project is used to build a Docker Compose service for the Kitsu API, Zou.
 
 # Docker Instructions
 
+## Build and Execute Docker Containers
+
+To build the Docker images and run the service containers, use
+
 `````
 cd mlw-zou-docker/Linux
 docker compose up -d --build
@@ -24,11 +28,17 @@ WARN[0000] No services to build
 
 ## Initialize the Database Schema
 
+>[!Note]
+> You only need to do this once.
+
 `````
 docker compose exec zou zou init-db
 `````
 
 ## Initialize some Data
+
+>[!Note]
+> You only need to do this once.
 
 `````
 docker compose exec zou zou init-data
@@ -36,11 +46,22 @@ docker compose exec zou zou init-data
 
 ### Add an Administrator
 
+>[!Note]
+> You only need to do this once.
+
 `````
 docker compose exec zou zou create-admin <email> --password <password>
 `````
 
-# Stop Services
+## Start Services
+
+To start the Docker containers, use
+
+`````
+docker compose up -d
+`````
+
+## Stop Services
 
 To stop the Docker containers, use
 
