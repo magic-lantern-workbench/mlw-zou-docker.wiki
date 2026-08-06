@@ -7,8 +7,8 @@ This page provides detailed information on how to bring up Zou for a studio conf
 To build the Docker images and run the service containers, use
 
 `````
-cd mlw-zou-docker/Linux
-docker compose -f docker-compose-studio.yml up -d --build
+$ cd mlw-zou-docker/Linux
+$ docker compose -f docker-compose-studio.yml up -d --build
 `````
 
 If successful, you should see the following
@@ -86,7 +86,7 @@ a628814a7abe   linux-zou                   "/docker-entrypoint.…"   4 minutes 
 > You only need to do this once.
 
 `````
-docker compose exec zou zou init-db
+$ docker compose exec zou zou init-db
 `````
 
 ## Initialize some Data
@@ -95,7 +95,7 @@ docker compose exec zou zou init-db
 > You only need to do this once.
 
 `````
-docker compose exec zou zou init-data
+$ docker compose exec zou zou init-data
 `````
 
 ### Add an Administrator
@@ -104,7 +104,7 @@ docker compose exec zou zou init-data
 > You only need to do this once.
 
 `````
-docker compose exec zou zou create-admin <email> --password <password>
+$ docker compose exec zou zou create-admin <email> --password <password>
 `````
 
 ## Start Services
@@ -112,7 +112,7 @@ docker compose exec zou zou create-admin <email> --password <password>
 To start the Docker containers, use
 
 `````
-docker compose up -d
+$ docker compose up -d
 `````
 
 ## Stop Services
@@ -120,7 +120,7 @@ docker compose up -d
 To stop the Docker containers, use
 
 `````
-docker compose down
+$ docker compose down
 `````
 
 Use the '-v' option to also remove the volumes. Note that removing volumes is not recoverable, so use at your own risk.
