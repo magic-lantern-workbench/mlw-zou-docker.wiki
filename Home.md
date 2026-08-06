@@ -16,7 +16,7 @@ docker compose up -d --build
 If successful, you should see the following
 
 `````
-$ docker compose up -d -- build
+$ docker compose up -d --build
 WARN[0000] No services to build                         
 [+] up 5/5
  ✔ Network linux_default     Created                                                                                           0.1s 
