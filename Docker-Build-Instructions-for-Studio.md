@@ -72,22 +72,16 @@ You can verify that the containers are running with:
 
 `````
 $ docker container ls
-CONTAINER ID   IMAGE                       COMMAND                  CREATED         STATUS                            PORTS      NAMES
-a628814a7abe   linux-zou                   "/docker-entrypoint.…"   4 minutes ago   Restarting (255) 40 seconds ago              zou
-7d904232396f   postgres:16                 "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes (healthy)            5432/tcp   zou-postgres
-4857bd4a791b   redis:7-alpine              "docker-entrypoint.s…"   4 minutes ago   Up 4 minutes                      6379/tcp   zou-redis
-2fc971d4f672   getmeili/meilisearch:v1.8   "tini -- /bin/sh -c …"   4 minutes ago   Up 4 minutes                      7700/tcp   zou-meilisearch
-
+CONTAINER ID   IMAGE                       COMMAND                  CREATED          STATUS                    PORTS                                         NAMES
+36e2af498222   linux-zou                   "/docker-entrypoint.…"   13 minutes ago   Up 13 minutes             0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp   zou
+fe16655acc40   postgres:16                 "docker-entrypoint.s…"   23 minutes ago   Up 23 minutes (healthy)   5432/tcp                                      zou-postgres
+bf93786e6e28   redis:7-alpine              "docker-entrypoint.s…"   23 minutes ago   Up 23 minutes             6379/tcp                                      zou-redis
+709c98d7d892   getmeili/meilisearch:v1.8   "tini -- /bin/sh -c …"   23 minutes ago   Up 23 minutes             7700/tcp                                      zou-meilisearch
 `````
 
 ## Initialize the Database Schema
 
->[!Note]
-> You only need to do this once.
-
-`````
-$ docker compose exec zou zou init-db
-`````
+You do not need to explicitly initialize the DB since this is done by the ENTRYPOINT shell script, _docker-entrypoint.sh_.
 
 ## Initialize some Data
 
