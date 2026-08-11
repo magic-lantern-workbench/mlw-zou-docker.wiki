@@ -85,12 +85,7 @@ You do not need to explicitly initialize the DB since this is done by the ENTRYP
 
 ## Initialize some Data
 
->[!Note]
-> You only need to do this once.
-
-`````
-$ docker compose exec zou zou init-data
-`````
+You do not need to explicitly initialize the Data since this is done by the ENTRYPOINT shell script, _docker-entrypoint.sh_.
 
 ### Add an Administrator
 
