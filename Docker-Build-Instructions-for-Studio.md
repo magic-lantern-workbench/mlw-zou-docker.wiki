@@ -87,7 +87,7 @@ You do not need to explicitly initialize the DB since this is done by the ENTRYP
 
 You do not need to explicitly initialize the Data since this is done by the ENTRYPOINT shell script, _docker-entrypoint.sh_.
 
-### Add an Administrator
+## Add an Administrator
 
 >[!Note]
 > You only need to do this once.
@@ -113,3 +113,25 @@ $ docker compose down
 `````
 
 Use the '-v' option to also remove the volumes. Note that removing volumes is not recoverable, so use at your own risk.
+
+# Troubleshooting
+
+## Retrieve Service Logs
+
+To get the logs for all the Docker services, use
+
+`````
+docker compose logs
+`````
+
+To get the logs for a specific Docker service, use
+
+`````
+docker compose logs <service-name>
+`````
+
+To stream the logs live, use
+
+`````
+docker compose logs -f
+`````
