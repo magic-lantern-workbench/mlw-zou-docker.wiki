@@ -137,3 +137,9 @@ To stream the logs live, use
 `````
 docker compose logs -f
 `````
+
+>[!Note]
+> Useful Options
+> * Add time: Add -t to see timestamps.
+> * Limit lines: Add --tail 50 to see only the last 50 lines.
+> * Recent logs: Add --since 10m to see logs from the last 10 minutes.
