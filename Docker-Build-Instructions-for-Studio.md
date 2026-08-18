@@ -87,6 +87,8 @@ You do not need to explicitly initialize the DB since this is done by the ENTRYP
 
 You do not need to explicitly initialize the Data since this is done by the ENTRYPOINT shell script, _docker-entrypoint.sh_.
 
+# Zou Administration
+
 ## Add an Administrator
 
 >[!Note]
