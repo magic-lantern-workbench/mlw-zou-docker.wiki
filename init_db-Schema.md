@@ -84,3 +84,93 @@ Manages review feedback histories.
 * _idperson_id_: Foreign Key linking to persons.id (The author)
 * _text_: Text (Markdown format feedback)
 * _path_: String (Filepath destinations for uploaded playback reviews)
+
+# Professional SQL Canvas (DBML)
+
+If you prefer a traditional database layout tool with tables, data types, and primary key lines, go to [dbdiagram.io](https://dbdiagram.io/). You can use their editor instantly without logging in. Paste this standard DBML code into their left panel:
+
+`````
+Table projects {
+  id uuid [pk]
+  name string
+  code string
+  status string
+  data jsonb
+}
+
+Table episodes {
+  id uuid [pk]
+  project_id uuid [ref: > projects.id]
+  name string
+}
+
+Table sequences {
+  id uuid [pk]
+  project_id uuid [ref: > projects.id]
+  parent_id uuid [ref: > episodes.id]
+  name string
+}
+
+Table shots {
+  id uuid [pk]
+  project_id uuid [ref: > projects.id]
+  parent_id uuid [ref: > sequences.id]
+  name string
+  frame_in int
+  frame_out int
+}
+
+Table assets {
+  id uuid [pk]
+  project_id uuid [ref: > projects.id]
+  asset_type_id uuid [ref: > asset_types.id]
+  name string
+}
+
+Table asset_types {
+  id uuid [pk]
+  name string
+}
+
+Table tasks {
+  id uuid [pk]
+  project_id uuid [ref: > projects.id]
+  entity_id uuid
+  task_type_id uuid [ref: > task_types.id]
+  task_status_id uuid [ref: > task_statuses.id]
+  assignee_id uuid [ref: > persons.id]
+}
+
+Table task_types {
+  id uuid [pk]
+  name string
+}
+
+Table task_statuses {
+  id uuid [pk]
+  name string
+  color string
+}
+
+Table persons {
+  id uuid [pk]
+  first_name string
+  last_name string
+  email string
+  role string
+  active boolean
+}
+
+Table comments {
+  id uuid [pk]
+  task_id uuid [ref: > tasks.id]
+  person_id uuid [ref: > persons.id]
+  text text
+}
+
+Table preview_files {
+  id uuid [pk]
+  comment_id uuid [ref: > comments.id]
+  path string
+}
+`````
