@@ -1,5 +1,16 @@
 The schema initialized by zou init-db organizes visual effects and animation workflows into clear table blocks.
 
+# Overview
+
+The **zou init-db** command (part of the [Kitsu API Documentation](https://zou.cg-wire.com/) for CGWire's Zou) initializes the PostgreSQL database schema using Flask-Migrate and Alembic. It sets up roughly 50 SQLAlchemy models representing production tracking entities like projects, shots, assets, tasks, and users.
+
+## Core Schema Components
+
+* _Entities & Hierarchy_: Polymorphic entity tables handle assets, shots, sequences, and episodes under projects.
+* _Production Tracking_: Tables for tasks, task statuses, casting, and departments.
+* _User Management_: Tables for users, persons, and permission roles.
+* _Versioning_: Controlled via Alembic migration scripts located in the migrations/ directory.
+
 # Core Tracking Tables
 
 ## projects
