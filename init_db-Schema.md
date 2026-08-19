@@ -51,3 +51,25 @@ Provides the pipeline color and progress metrics.
 * _id_: UUID / Primary Key
 * _name_: String (e.g., "Todo", "WIP", "Review", "Approved")
 * _color_: String (Hex value representation used across Kitsu panels)
+
+# Identity & Collaboration Tables
+
+## persons
+
+Stores personal and workspace identities for studio tracking.
+
+* _id_: UUID / Primary Key
+* _first_name_ / _last_name_: String
+* _email_: String (Unique handle)
+* _role_: String (Determines platform scope: Admin, Studio Manager, Artist)
+* _active_: Boolean (Toggles studio directory access)
+
+## comments / preview_files
+
+Manages review feedback histories.
+
+* _id_: UUID / Primary Key
+* _task_id_: Foreign Key linking to tasks.
+* _idperson_id_: Foreign Key linking to persons.id (The author)
+* _text_: Text (Markdown format feedback)
+* _path_: String (Filepath destinations for uploaded playback reviews)
