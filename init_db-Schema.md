@@ -30,3 +30,24 @@ Manages the reusable 3D or 2D properties built for production.
 * _name_: String (e.g., "MainCharacter_Hero")
 * _project_id_: Foreign Key linking to projects.id
 * _asset_type_id_: Foreign Key linking to a categorization table (e.g., Character, Prop, Environment)
+
+# Task Management & Status Tables
+
+## tasks
+
+The central link connecting entities to their state of completion.
+
+* _id_: UUID / Primary Key
+* _project_id_: Foreign Key linking to projects.
+* _identity_id_: Foreign Key linking polymorphically to an asset, shot, or sequence
+* _task_type_id_: Foreign Key mapping to pipeline disciplines (e.g., Modeling, Animation, Compositing)
+* _task_status_id_: Foreign Key mapping to current execution states
+* _assignee_id_: Foreign Key mapping to the active artist working the task
+
+## task_statuses
+
+Provides the pipeline color and progress metrics.
+
+* _id_: UUID / Primary Key
+* _name_: String (e.g., "Todo", "WIP", "Review", "Approved")
+* _color_: String (Hex value representation used across Kitsu panels)
