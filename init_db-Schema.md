@@ -6,8 +6,18 @@ The schema initialized by zou init-db organizes visual effects and animation wor
 
 This table represents the root production container for an entry.
 
-* id: UUID / Primary Key
-* name: String (The public-facing name of the film or show)
-* code: String (Short identifier, e.g., "M3Y")
-* status: String (e.g., active, archived)
-* data: JSONB (Stores variable metadata and framerates)
+* _id_: UUID / Primary Key
+* _name_: String (The public-facing name of the film or show)
+* _code_: String (Short identifier, e.g., "M3Y")
+* _status_: String (e.g., active, archived)
+* _data_: JSONB (Stores variable metadata and framerates)
+
+## episodes / sequences / shots
+
+These handling structures manage nested narrative content.
+
+* _id_: UUID / Primary Key
+* _name_: String (e.g., "sq010", "sh020")
+* _project_id_: Foreign Key linking to projects.id
+*_ parent_id_: Foreign Key (self-referencing logic for episodes or sequences containing downstream shots)
+* _frame_in / frame_out_: Integer (Determines start/end frames for shots)
