@@ -42,7 +42,7 @@ For example:
 docker exec -i zou-postgres pg_dump -U zou -d zoudb --schema-only > schema.sql
 `````
 
-# View the Schema Interactively
+## View the Schema Interactively
 
 If you just want to inspect the tables and columns inside your terminal instead of saving them to a file, open the interactive PostgreSQL terminal:
 
