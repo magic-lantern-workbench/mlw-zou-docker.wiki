@@ -26,6 +26,22 @@ If one of the service is set to false, it means that it is down or that Zou cann
 
 Database refers to Posgres, Key Value Store refers to Redis, Event Stream refers to zou-events service, job queue refers to zou-jobs service.
 
+# PostgresQL Commands
+
+## Extract Schema to a File
+
+Run this command from your host terminal to export the schema structure without any table data:
+
+`````
+docker exec -i <container_name> pg_dump -U <username> -d <database_name> --schema-only > schema.sql
+`````
+
+For example:
+
+`````
+docker exec -i zou-postgres pg_dump -U zou -d zoudb --schema-only > schema.sql
+`````
+
 # References
 
 * [CGWire Troubleshooting](https://zou.cg-wire.com/troubleshooting/)
