@@ -50,7 +50,7 @@ If you just want to inspect the tables and columns inside your terminal instead 
 docker exec -it <container_name> psql -U <username> -d <database_name>
 `````
 
-Once inside the psql prompt, use these internal shortcuts:
+Once inside the psql prompt (i.e. '**zoudb=#**'), use these internal shortcuts:
 
 * \dn : List all schemas.
 * \dt : List all tables in the current schema.
