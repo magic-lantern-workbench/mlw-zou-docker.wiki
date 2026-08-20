@@ -42,6 +42,21 @@ For example:
 docker exec -i zou-postgres pg_dump -U zou -d zoudb --schema-only > schema.sql
 `````
 
+# View the Schema Interactively
+
+If you just want to inspect the tables and columns inside your terminal instead of saving them to a file, open the interactive PostgreSQL terminal:
+
+`````
+docker exec -it <container_name> psql -U <username> -d <database_name>
+`````
+
+Once inside the psql prompt, use these internal shortcuts:
+
+* \dn : List all schemas.
+* \dt : List all tables in the current schema.
+* \d <table_name> : View columns, data types, and constraints for a specific table.
+* \q : Exit the prompt.
+
 # References
 
 * [CGWire Troubleshooting](https://zou.cg-wire.com/troubleshooting/)
