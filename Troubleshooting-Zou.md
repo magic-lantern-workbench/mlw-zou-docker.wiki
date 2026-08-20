@@ -58,11 +58,11 @@ docker exec -it zou-postgres psql -U zou -d zoudb
 
 Once inside the psql prompt (i.e. '**zoudb=#**'), use these internal shortcuts:
 
-* \dn : List all schemas.
-* \dt : List all tables in the current schema.
-* \d <table_name> : View columns, data types, and constraints for a specific table.
-* \h : Help
-* \q : Exit the prompt.
+* **\dn** : List all schemas.
+* **\dt** : List all tables in the current schema.
+* **\d <table_name>** : View columns, data types, and constraints for a specific table.
+* **\h** : Help
+* **\q** : Exit the prompt.
 
 # References
 
