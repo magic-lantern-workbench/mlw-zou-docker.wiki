@@ -26,7 +26,7 @@ If one of the service is set to false, it means that it is down or that Zou cann
 
 Database refers to Posgres, Key Value Store refers to Redis, Event Stream refers to zou-events service, job queue refers to zou-jobs service.
 
-# PostgresQL Commands
+# PostgreSQL Commands
 
 ## Extract Schema to a File
 
