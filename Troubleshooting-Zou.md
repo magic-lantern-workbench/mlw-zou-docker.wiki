@@ -55,6 +55,7 @@ Once inside the psql prompt, use these internal shortcuts:
 * \dn : List all schemas.
 * \dt : List all tables in the current schema.
 * \d <table_name> : View columns, data types, and constraints for a specific table.
+* \h : Help
 * \q : Exit the prompt.
 
 # References
