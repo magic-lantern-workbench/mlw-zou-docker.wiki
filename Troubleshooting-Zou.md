@@ -1,4 +1,4 @@
-This page provides documentation for troubleshooting the Kitsu API, Zou. The information on this page targets the configuration used in the mlw-zou-docker Docker Compose project.
+This page provides documentation for troubleshooting the Kitsu API, Zou. The information on this page targets the configuration used in the **mlw-zou-docker** Docker Compose project.
 
 # Error logs
 
@@ -25,3 +25,7 @@ You should see something like this:
 If one of the service is set to false, it means that it is down or that Zou cannot connect to it. Zou cannot run properly in that case.
 
 Database refers to Posgres, Key Value Store refers to Redis, Event Stream refers to zou-events service, job queue refers to zou-jobs service.
+
+# References
+
+* [CGWire Troubleshooting](https://zou.cg-wire.com/troubleshooting/)
