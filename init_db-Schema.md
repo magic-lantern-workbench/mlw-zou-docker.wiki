@@ -69,6 +69,9 @@ The central link connecting entities to their state of completion.
 * _task_status_id_: Foreign Key mapping to current execution states
 * _assignee_id_: Foreign Key mapping to the active artist working the task
 
+>[!Note]
+> More information on the task PostgreSQL table may be found at [PostgreSQL task Tables](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-task-Tables).
+
 ## task_statuses
 
 Provides the pipeline color and progress metrics.
