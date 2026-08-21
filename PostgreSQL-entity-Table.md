@@ -1,5 +1,7 @@
 This page defines the **entity** table, used by episodes, sequences, shots and assets.
 
+# entity Table
+
 `````
                               Table "public.entity"
        Column       |            Type             | Collation | Nullable | Default 
@@ -63,4 +65,28 @@ Referenced by:
     TABLE "subscription" CONSTRAINT "subscription_entity_id_fkey" FOREIGN KEY (entity_id) REFERENCES entity(id)
     TABLE "task" CONSTRAINT "task_entity_id_fkey" FOREIGN KEY (entity_id) REFERENCES entity(id)
     TABLE "working_file" CONSTRAINT "working_file_entity_id_fkey" FOREIGN KEY (entity_id) REFERENCES entity(id)
+`````
+
+# entity_type Table
+
+`````
+                         Table "public.entity_type"
+   Column    |            Type             | Collation | Nullable | Default 
+-------------+-----------------------------+-----------+----------+---------
+ name        | character varying(30)       |           | not null | 
+ short_name  | character varying(20)       |           |          | 
+ description | text                        |           |          | 
+ archived    | boolean                     |           |          | 
+ id          | uuid                        |           | not null | 
+ created_at  | timestamp without time zone |           |          | 
+ updated_at  | timestamp without time zone |           |          | 
+Indexes:
+    "entity_type_pkey" PRIMARY KEY, btree (id)
+    "ix_entity_type_name" UNIQUE, btree (name)
+Referenced by:
+    TABLE "asset_instance" CONSTRAINT "asset_instance_entity_type_id_fkey" FOREIGN KEY (entity_type_id) REFERENCES entity_type(id)
+    TABLE "entity" CONSTRAINT "entity_entity_type_id_fkey" FOREIGN KEY (entity_type_id) REFERENCES entity_type(id)
+    TABLE "project_asset_type_link" CONSTRAINT "project_asset_type_link_asset_type_id_fkey" FOREIGN KEY (asset_type_id) REFERENCES entity_type(id)
+    TABLE "project_template_asset_type_link" CONSTRAINT "project_template_asset_type_link_asset_type_id_fkey" FOREIGN KEY (asset_type_id) REFERENCES entity_type(id)
+    TABLE "task_type_asset_type_link" CONSTRAINT "task_type_asset_type_link_asset_type_id_fkey" FOREIGN KEY (asset_type_id) REFERENCES entity_type(id)
 `````
