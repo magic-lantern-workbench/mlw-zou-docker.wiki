@@ -1,4 +1,4 @@
-This page defines the **entity** table, used by sequences, shots and.
+This page defines the **entity** table, used by episodes, sequences, shots and assets.
 
 `````
                               Table "public.entity"
