@@ -41,6 +41,9 @@ These handling structures manage nested narrative content.
 *_ parent_id_: Foreign Key (self-referencing logic for episodes or sequences containing downstream shots)
 * _frame_in / frame_out_: Integer (Determines start/end frames for shots)
 
+>[!Note]
+> The entity table definition may be found on the [PostgreSQL entity Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-entity-Table) wiki page.
+
 ## assets
 
 Manages the reusable 3D or 2D properties built for production.
