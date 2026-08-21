@@ -1,6 +1,7 @@
 This page defines the PostgreSQL project table fields.
 
 `````
+                                      Table "public.project"
               Column               |            Type             | Collation | Nullable | Default 
 ------------------------------------+-----------------------------+-----------+----------+---------
  name                               | character varying(80)       |           | not null | 
