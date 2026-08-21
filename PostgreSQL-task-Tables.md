@@ -2,6 +2,8 @@ This page identifies the tables used for Kistsu tasks.
 
 # task Table
 
+This table defines a task.
+
 `````
                                 Table "public.task"
         Column        |            Type             | Collation | Nullable | Default 
@@ -60,4 +62,46 @@ Referenced by:
     TABLE "task_person_link" CONSTRAINT "task_person_link_task_id_fkey" FOREIGN KEY (task_id) REFERENCES task(id)
     TABLE "time_spent" CONSTRAINT "time_spent_task_id_fkey" FOREIGN KEY (task_id) REFERENCES task(id)
     TABLE "working_file" CONSTRAINT "working_file_task_id_fkey" FOREIGN KEY (task_id) REFERENCES task(id)
+`````
+
+# task_status Table
+
+This table defines the status of a task.
+
+`````
+                            Table "public.task_status"
+       Column        |            Type             | Collation | Nullable | Default 
+---------------------+-----------------------------+-----------+----------+---------
+ name                | character varying(40)       |           | not null | 
+ archived            | boolean                     |           |          | 
+ short_name          | character varying(10)       |           | not null | 
+ description         | text                        |           |          | 
+ color               | character varying(7)        |           | not null | 
+ priority            | integer                     |           |          | 
+ is_done             | boolean                     |           |          | 
+ is_artist_allowed   | boolean                     |           |          | 
+ is_client_allowed   | boolean                     |           |          | 
+ is_retake           | boolean                     |           |          | 
+ is_feedback_request | boolean                     |           |          | 
+ is_default          | boolean                     |           |          | 
+ is_wip              | boolean                     |           |          | 
+ shotgun_id          | integer                     |           |          | 
+ for_concept         | boolean                     |           |          | false
+ id                  | uuid                        |           | not null | 
+ created_at          | timestamp without time zone |           |          | 
+ updated_at          | timestamp without time zone |           |          | 
+Indexes:
+    "task_status_pkey" PRIMARY KEY, btree (id)
+    "ix_task_status_is_default" btree (is_default)
+    "ix_task_status_is_done" btree (is_done)
+    "ix_task_status_is_feedback_request" btree (is_feedback_request)
+    "ix_task_status_is_wip" btree (is_wip)
+    "ix_task_status_short_name" UNIQUE, btree (short_name)
+Referenced by:
+    TABLE "comment" CONSTRAINT "comment_task_status_id_fkey" FOREIGN KEY (task_status_id) REFERENCES task_status(id)
+    TABLE "project_task_status_link" CONSTRAINT "project_task_status_link_task_status_id_fkey" FOREIGN KEY (task_status_id) REFERENCES task_status(id)
+    TABLE "project_template_task_status_link" CONSTRAINT "project_template_task_status_link_task_status_id_fkey" FOREIGN KEY (task_status_id) REFERENCES task_status(id)
+    TABLE "status_automation" CONSTRAINT "status_automation_in_task_status_id_fkey" FOREIGN KEY (in_task_status_id) REFERENCES task_status(id)
+    TABLE "status_automation" CONSTRAINT "status_automation_out_task_status_id_fkey" FOREIGN KEY (out_task_status_id) REFERENCES task_status(id)
+    TABLE "task" CONSTRAINT "task_task_status_id_fkey" FOREIGN KEY (task_status_id) REFERENCES task_status(id)
 `````
