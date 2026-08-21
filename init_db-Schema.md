@@ -1,4 +1,4 @@
-The schema initialized by zou init-db organizes visual effects and animation workflows into clear table blocks.
+The schema initialized by **zou init-db** organizes visual effects and animation workflows into clear table blocks.
 
 # Overview
 
@@ -12,6 +12,11 @@ The **zou init-db** command (part of the [Kitsu API Documentation](https://zou.c
 * _Versioning_: Controlled via Alembic migration scripts located in the migrations/ directory.
 
 # Core Tracking Tables
+
+Here is a quick, high-level overview of the init_db  tables.
+
+>[!Note]
+> The full list of tables may be found on the [PostgreSQL Schema Tables](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-Schema-Tables) wiki page..
 
 ## projects
 
