@@ -1,0 +1,86 @@
+This page lists the current Zou tables for the Kitsu API.
+
+
+`````
+                             List of relations
+ Schema |                       Name                        | Type  | Owner 
+--------+---------------------------------------------------+-------+-------
+ public | alembic_version                                   | table | zou
+ public | api_event                                         | table | zou
+ public | asset_instance                                    | table | zou
+ public | asset_instance_link                               | table | zou
+ public | attachment_file                                   | table | zou
+ public | budget                                            | table | zou
+ public | budget_entry                                      | table | zou
+ public | build_job                                         | table | zou
+ public | chat                                              | table | zou
+ public | chat_message                                      | table | zou
+ public | chat_participant                                  | table | zou
+ public | comment                                           | table | zou
+ public | comment_acknoledgments                            | table | zou
+ public | comment_department_mentions                       | table | zou
+ public | comment_mentions                                  | table | zou
+ public | comment_preview_link                              | table | zou
+ public | custom_action                                     | table | zou
+ public | data_import_error                                 | table | zou
+ public | day_off                                           | table | zou
+ public | department                                        | table | zou
+ public | department_link                                   | table | zou
+ public | department_metadata_descriptor_link               | table | zou
+ public | desktop_login_log                                 | table | zou
+ public | entity                                            | table | zou
+ public | entity_concept_link                               | table | zou
+ public | entity_link                                       | table | zou
+ public | entity_type                                       | table | zou
+ public | entity_version                                    | table | zou
+ public | file_status                                       | table | zou
+ public | hardware_item                                     | table | zou
+ public | hardware_item_department_link                     | table | zou
+ public | login_log                                         | table | zou
+ public | metadata_descriptor                               | table | zou
+ public | milestone                                         | table | zou
+ public | news                                              | table | zou
+ public | notification                                      | table | zou
+ public | organisation                                      | table | zou
+ public | output_file                                       | table | zou
+ public | output_type                                       | table | zou
+public | person                                            | table | zou
+ public | playlist                                          | table | zou
+ public | playlist_share_link                               | table | zou
+ public | plugin                                            | table | zou
+ public | preview_background_file                           | table | zou
+ public | preview_file                                      | table | zou
+ public | production_schedule_version                       | table | zou
+ public | production_schedule_version_task_link             | table | zou
+ public | production_schedule_version_task_link_person_link | table | zou
+ public | project                                           | table | zou
+ public | project_asset_type_link                           | table | zou
+ public | project_person_link                               | table | zou
+ public | project_preview_background_file_link              | table | zou
+ public | project_status                                    | table | zou
+ public | project_status_automation_link                    | table | zou
+ public | project_task_status_link                          | table | zou
+ public | project_task_type_link                            | table | zou
+ public | project_template                                  | table | zou
+ public | project_template_asset_type_link                  | table | zou
+ public | project_template_preview_background_file_link     | table | zou
+ public | project_template_status_automation_link           | table | zou
+ public | project_template_task_status_link                 | table | zou
+ public | project_template_task_type_link                   | table | zou
+ public | salary_scale                                      | table | zou
+ public | schedule_item                                     | table | zou
+ public | search_filter                                     | table | zou
+ public | search_filter_group                               | table | zou
+ public | software                                          | table | zou
+ public | software_department_link                          | table | zou
+ public | status_automation                                 | table | zou
+ public | studio                                            | table | zou
+ public | subscription                                      | table | zou
+ public | task                                              | table | zou
+ public | task_person_link                                  | table | zou
+ public | task_status                                       | table | zou
+ public | task_type                                         | table | zou
+ public | task_type_asset_type_link                         | table | zou
+ public | time_spent                                        | table | zou
+ public | working_file                                      | table | zou
+`````
