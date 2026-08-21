@@ -28,6 +28,9 @@ This table represents the root production container for an entry.
 * _status_: String (e.g., active, archived)
 * _data_: JSONB (Stores variable metadata and framerates)
 
+>[!Note]
+> The project table definition may be found on the [PostgreSQL project Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-project-Table) wiki page.
+
 ## episodes / sequences / shots
 
 These handling structures manage nested narrative content.
