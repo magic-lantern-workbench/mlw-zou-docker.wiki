@@ -44,7 +44,7 @@ This page lists the current Zou tables for the Kitsu API.
  public | organisation                                      | table | zou
  public | output_file                                       | table | zou
  public | output_type                                       | table | zou
-public | person                                            | table | zou
+ public | person                                            | table | zou
  public | playlist                                          | table | zou
  public | playlist_share_link                               | table | zou
  public | plugin                                            | table | zou
