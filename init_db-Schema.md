@@ -70,7 +70,7 @@ The central link connecting entities to their state of completion.
 * _assignee_id_: Foreign Key mapping to the active artist working the task
 
 >[!Note]
-> More information on the task PostgreSQL table may be found at [PostgreSQL task Tables](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-task-Tables).
+> More information on the task PostgreSQL table may be found at [PostgreSQL task Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-task-Tables#task-table).
 
 ## task_statuses
 
