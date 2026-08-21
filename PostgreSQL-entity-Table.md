@@ -1,4 +1,4 @@
-This page defines the **entity** table, used by episodes, sequences, shots and assets.
+This page defines the **entity** schema, used by episodes, sequences, shots and assets.
 
 # entity Table
 
