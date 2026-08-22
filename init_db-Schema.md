@@ -31,6 +31,10 @@ This table represents the root production container for an entry.
 >[!Note]
 > The project table definition may be found on the [PostgreSQL project Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-project-Table) wiki page.
 
+### project REST API
+
+Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-projects
+
 ## episodes / sequences / shots
 
 These handling structures manage nested narrative content.
