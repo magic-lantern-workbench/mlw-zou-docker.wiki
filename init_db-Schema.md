@@ -8,10 +8,12 @@ The schema initialized by **zou init-db** organizes visual effects and animation
   * [projects](#projects)
     * [projects REST API](#projects-rest-api)
   * [episodes / sequences / shots](#episodes--sequences--shots)
+    * [shots REST API](#shots-rest-api)
   * [assets](#assets)
     * [assets REST API](#assets-rest-api)
 * [Task Management & Status Tables](#task-management--status-tables)
   * [tasks](#tasks)
+  * [tasks_statuses[(#tasks_statuses)
 
 # Overview
 
@@ -61,7 +63,7 @@ These handling structures manage nested narrative content.
 >[!Note]
 > The entity table definition may be found on the [PostgreSQL entity Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-entity-Table) wiki page.
 
-## shots REST API
+### shots REST API
 
 The Kitsu REST API for episodes, sequences and shots are all found at: https://api-docs.kitsu.cloud/group/endpoint-shots.
 
