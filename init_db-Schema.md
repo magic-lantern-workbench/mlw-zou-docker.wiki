@@ -46,7 +46,7 @@ This table represents the root production container for an entry.
 
 ### projects REST API
 
-Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-projects
+Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-projects.
 
 ## episodes / sequences / shots
 
@@ -60,6 +60,10 @@ These handling structures manage nested narrative content.
 
 >[!Note]
 > The entity table definition may be found on the [PostgreSQL entity Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-entity-Table) wiki page.
+
+## shots REST API
+
+The Kitsu REST API for episodes, sequences and shots are all found at: https://api-docs.kitsu.cloud/group/endpoint-shots.
 
 ## assets
 
@@ -75,7 +79,7 @@ Manages the reusable 3D or 2D properties built for production.
 
 ## assets REST API
 
-Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-assets
+Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-assets.
 
 # Task Management & Status Tables
 
