@@ -13,6 +13,7 @@ The schema initialized by **zou init-db** organizes visual effects and animation
     * [assets REST API](#assets-rest-api)
 * [Task Management & Status Tables](#task-management--status-tables)
   * [tasks](#tasks)
+    * [tasks REST API](#tasks-rest-api)
   * [task_statuses](#task_statuses)
 
 # Overview
@@ -98,6 +99,10 @@ The central link connecting entities to their state of completion.
 
 >[!Note]
 > More information on the task PostgreSQL table may be found at [PostgreSQL task Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-task-Tables#task-table).
+
+### tasks REST API
+
+Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-tasks
 
 ## task_statuses
 
