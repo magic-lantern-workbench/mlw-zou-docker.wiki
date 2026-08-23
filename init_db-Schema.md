@@ -7,7 +7,7 @@ The schema initialized by **zou init-db** organizes visual effects and animation
 * [Core Tracking Tables](#core-tracking-tables)
   * [projects](#projects)
     * [projects REST API](#projects-rest-api)
-  * [episodes / sequences / shots](#episodes-sequences-shots)
+  * [episodes / sequences / shots](#episodes--sequences--shots)
   * [assets](#assets)
     * [assets REST API](#assets-rest-api)
 
