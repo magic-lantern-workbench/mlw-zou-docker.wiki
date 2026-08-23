@@ -13,7 +13,7 @@ The schema initialized by **zou init-db** organizes visual effects and animation
     * [assets REST API](#assets-rest-api)
 * [Task Management & Status Tables](#task-management--status-tables)
   * [tasks](#tasks)
-  * [tasks_statuses[(#tasks_statuses)
+  * [task_statuses](#task_statuses)
 
 # Overview
 
