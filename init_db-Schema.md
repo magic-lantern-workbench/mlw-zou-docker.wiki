@@ -2,8 +2,8 @@ The schema initialized by **zou init-db** organizes visual effects and animation
 
 ## Table of Contents
 
-* [Overview](@overview)
-  * [Core Schema Components](@core-schema-components)
+* [Overview](#overview)
+  * [Core Schema Components](#core-schema-components)
 
 # Overview
 
