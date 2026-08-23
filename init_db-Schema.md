@@ -10,6 +10,8 @@ The schema initialized by **zou init-db** organizes visual effects and animation
   * [episodes / sequences / shots](#episodes--sequences--shots)
   * [assets](#assets)
     * [assets REST API](#assets-rest-api)
+* [Task Management & Status Tables](#task-management--status-tables)
+  * [tasks](#tasks)
 
 # Overview
 
