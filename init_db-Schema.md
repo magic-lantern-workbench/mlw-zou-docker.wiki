@@ -1,5 +1,10 @@
 The schema initialized by **zou init-db** organizes visual effects and animation workflows into clear table blocks.
 
+## Table of Contents
+
+* [Overview](@overview)
+  * [Core Schema Components](@core-schema-components)
+
 # Overview
 
 The **zou init-db** command (part of the [Kitsu API Documentation](https://zou.cg-wire.com/) for CGWire's Zou) initializes the PostgreSQL database schema using Flask-Migrate and Alembic. It sets up roughly 50 SQLAlchemy models representing production tracking entities like projects, shots, assets, tasks, and users.
@@ -31,7 +36,7 @@ This table represents the root production container for an entry.
 >[!Note]
 > The project table definition may be found on the [PostgreSQL project Table](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-project-Table) wiki page.
 
-### project REST API
+### projects REST API
 
 Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-projects
 
@@ -59,6 +64,10 @@ Manages the reusable 3D or 2D properties built for production.
 
 >[!Note]
 > Assets use the entity tables as well as asset tables. See the [PostgreSQL asset Tables](https://github.com/magic-lantern-workbench/mlw-zou-docker/wiki/PostgreSQL-asset-Tables) wiki page for additional information.
+
+## assets REST API
+
+Kitsu Online Reference: https://api-docs.kitsu.cloud/group/endpoint-assets
 
 # Task Management & Status Tables
 
