@@ -4,6 +4,8 @@ The schema initialized by **zou init-db** organizes visual effects and animation
 
 * [Overview](#overview)
   * [Core Schema Components](#core-schema-components)
+* [Core Tracking Tables](#core-tracking-tables)
+  * [projects](#projects)
 
 # Overview
 
