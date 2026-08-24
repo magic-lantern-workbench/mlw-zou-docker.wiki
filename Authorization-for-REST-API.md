@@ -30,7 +30,7 @@ A successful login returns a 200 OK status and a JSON body containing your JWT:
 
 # Use the Token in Future Requests
 
-Save the access_token value. For every subsequent API call to secured endpoints, add an Authorization header formatted as Bearer <your_access_token>.
+Save the access_token value. For every subsequent API call to secured endpoints, add an Authorization header formatted as "Bearer <your_access_token>".
 
 Example GET request using the token:
 
