@@ -38,3 +38,13 @@ Example GET request using the token:
 curl -X GET http://localhost:5000/projects \
      -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5..."
 `````
+
+# Managing Token Expiration
+
+## Refresh
+
+If your token expires, you can obtain a new one without re-entering credentials by hitting the _/auth/refresh_ endpoint.
+
+## Logout
+
+To invalidate your active session token safely, send a request to _/auth/logout_.
