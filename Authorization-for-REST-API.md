@@ -35,7 +35,7 @@ Save the access_token value. For every subsequent API call to secured endpoints,
 Example GET request using the token:
 
 `````
-curl -X GET http://localhost:5000/projects \
+curl -X GET http://localhost:5000/data/projects/open \
      -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5..."
 `````
 
